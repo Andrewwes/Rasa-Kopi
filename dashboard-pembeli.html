@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rasa Kopi - Pesan Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">RK</span>
+        <div class="brand-text">
+          <span class="brand-name">Rasa Kopi</span>
+          <span class="brand-tagline">Kopi &amp; camilan sekitar kampus</span>
+        </div>
+      </a>
+
+      <nav class="tabs" aria-label="Kategori menu">
+        <button class="tab-btn active" data-category="kopi">Kopi</button>
+        <button class="tab-btn" data-category="makanan">Makanan</button>
+      </nav>
+
+      <div class="header-actions">
+        <a class="link-staff" href="index.html">← Beranda</a>
+        <a class="link-staff" href="dashboard-admin.html">Staff / Admin →</a>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="menu-section" aria-label="Daftar menu">
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <aside class="receipt-panel" aria-label="Keranjang / struk">
+        <div class="receipt">
+          <div class="receipt-top">
+            <span class="receipt-logo">RASA KOPI</span>
+            <span class="receipt-sub">Struk Sementara</span>
+          </div>
+          <div class="receipt-items" id="receiptItems">
+            <p class="receipt-empty">
+              Keranjang masih kosong.<br />Pilih menu di sebelah kiri untuk
+              mulai transaksi.
+            </p>
+          </div>
+          <div class="receipt-divider"></div>
+          <div class="receipt-total-row">
+            <span>Total</span>
+            <span id="receiptTotal">Rp0</span>
+          </div>
+          <button class="btn-checkout" id="btnCheckout" disabled>
+            Bayar dengan QRIS
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- ============ MODAL QRIS ============ -->
+    <div class="modal-overlay" id="qrisModal">
+      <div
+        class="modal-box qris-box"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Pembayaran QRIS"
+      >
+        <button class="modal-close" id="btnCloseQris" aria-label="Tutup">
+          ✕
+        </button>
+        <h2 class="qris-title">Scan QRIS untuk Membayar</h2>
+        <img
+          id="qrisImage"
+          src="qris-rasa-kopi.png"
+          alt="QRIS Rasa Kopi"
+          class="qris-canvas"
+        />
+        <p class="qris-note">
+          *Contoh tampilan QRIS untuk demo — bukan koneksi pembayaran sungguhan.
+        </p>
+        <div class="qris-total-row">
+          <span>Total Tagihan</span>
+          <strong id="qrisTotal">Rp0</strong>
+        </div>
+        <button class="btn-confirm-payment" id="btnConfirmPayment">
+          Konfirmasi Pembayaran Diterima
+        </button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="buyer.js"></script>
+  </body>
+</html>

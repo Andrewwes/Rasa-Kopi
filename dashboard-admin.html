@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rasa Kopi - Dashboard Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">RK</span>
+        <div class="brand-text">
+          <span class="brand-name">Rasa Kopi</span>
+          <span class="brand-tagline">Dashboard Admin</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <a class="link-staff" href="index.html">← Beranda</a>
+        <a class="link-staff" href="dashboard-pembeli.html"
+          >🛍 Lihat Tampilan Pembeli →</a
+        >
+      </div>
+    </header>
+
+    <main class="admin-layout">
+      <section class="stat-section">
+        <div class="stat-section-head">
+          <h2>Ringkasan Hari Ini</h2>
+          <span class="stat-tanggal" id="statTanggalHariIni"></span>
+        </div>
+        <div class="stat-cards">
+          <div class="stat-card">
+            <span class="stat-card-label">Pendapatan</span>
+            <span class="stat-card-value" id="statPendapatan">Rp0</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-label">Keuntungan</span>
+            <span class="stat-card-value" id="statKeuntungan">Rp0</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-label">Transaksi</span>
+            <span class="stat-card-value" id="statTransaksi">0</span>
+          </div>
+        </div>
+        <button class="btn-reset-harian" id="btnResetHarian">
+          Reset Transaksi Hari Ini
+        </button>
+      </section>
+
+      <section class="history-section">
+        <h2>Riwayat Keuntungan Harian</h2>
+        <div class="history-list" id="historyList"></div>
+      </section>
+
+      <section class="menu-manage-section">
+        <h2>Kelola Menu &amp; Stok</h2>
+
+        <div class="admin-add-form">
+          <h3>Tambah Menu Baru</h3>
+          <div class="admin-add-grid">
+            <input type="text" id="newNama" placeholder="Nama menu" />
+            <select id="newKategori">
+              <option value="kopi">Kopi</option>
+              <option value="makanan">Makanan</option>
+            </select>
+            <input
+              type="number"
+              id="newHarga"
+              placeholder="Harga jual (Rp)"
+              min="0"
+            />
+            <input
+              type="number"
+              id="newModal"
+              placeholder="Modal (Rp)"
+              min="0"
+            />
+            <input type="number" id="newStok" placeholder="Stok awal" min="0" />
+            <input type="text" id="newFoto" placeholder="URL foto (opsional)" />
+            <input
+              type="text"
+              id="newDeskripsi"
+              placeholder="Keterangan singkat"
+              class="span-2"
+            />
+            <button class="btn-add-product" id="btnAddProduct">
+              + Tambah Menu
+            </button>
+          </div>
+        </div>
+
+        <div class="admin-table" id="adminTableBody"></div>
+      </section>
+
+      <section class="stat-section export-section">
+        <h2>Sinkronkan ke Semua Device</h2>
+        <p class="export-note">
+          Unduh data.js dibawah ini, setelah menambahkan menu baru dan foto
+          baru, setelah itu masukkan file data.js baru ke hosting (GitHub
+          Pages/Netlify/dsb) agar semua device yang mengakses website ini
+          mendapatkan data terbaru.
+        </p>
+        <button class="btn-export-data" id="btnExportData">
+          ⬇ Unduh data.js Terbaru
+        </button>
+      </section>
+    </main>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rasa Kopi - Kopi &amp; Camilan Sekitar Kampus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="landing-wrap">
+      <!-- ============ SIDEBAR ============ -->
+      <aside class="landing-sidebar">
+        <div class="landing-logo">
+          <img src="rasa-kopi-logo.png" alt="Rasa Kopi" />
+        </div>
+
+        <button class="btn-go-order" id="btnGoOrder">GO ORDER!</button>
+
+        <nav class="landing-nav" aria-label="Navigasi utama">
+          <a href="#menu">MENU</a>
+          <a href="#location">LOCATION</a>
+          <a href="#about">ABOUT US</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+
+        <div class="landing-sidebar-footer">
+          © <span id="tahunSekarang"></span> Rasa Kopi.<br />
+          Kopi &amp; camilan sekitar kampus.
+        </div>
+      </aside>
+
+      <!-- ============ MAIN ============ -->
+      <main class="landing-main">
+        <!-- ---------- HERO ---------- -->
+        <section class="hero-section" id="beranda">
+          <h1>WELCOME TO RASA KOPI</h1>
+          <p class="hero-sub">
+            Rasa Kopi berdiri dari kecintaan sederhana terhadap secangkir kopi 
+            yang hangat dan suasana yang nyaman untuk berkumpul.
+          </p>
+
+          <div class="hero-collage">
+            <img
+              class="tile-1"
+              src="https://picsum.photos/seed/rasakopi-1/500/500"
+              alt="Suasana kedai Rasa Kopi"
+            />
+            <img
+              class="tile-2"
+              src="https://picsum.photos/seed/rasakopi-2/300/150"
+              alt="Barista menyeduh kopi"
+            />
+            <div class="collage-logo-tile tile-3">
+              <img src="rasa-kopi-logo.png" alt="Logo Rasa Kopi" />
+            </div>
+            <img
+              class="tile-4"
+              src="https://picsum.photos/seed/rasakopi-4/300/150"
+              alt="Secangkir kopi"
+            />
+            <img
+              class="tile-5"
+              src="https://picsum.photos/seed/rasakopi-5/500/150"
+              alt="Pelanggan menikmati kopi"
+            />
+            <img
+              class="tile-6"
+              src="https://picsum.photos/seed/rasakopi-6/300/150"
+              alt="Interior kedai"
+            />
+            <img
+              class="tile-7"
+              src="https://picsum.photos/seed/rasakopi-7/300/150"
+              alt="Camilan Rasa Kopi"
+            />
+            <img
+              class="tile-8"
+              src="https://picsum.photos/seed/rasakopi-8/500/150"
+              alt="Meja dan kursi kedai"
+            />
+          </div>
+        </section>
+
+        <!-- ---------- MENU (read-only) ---------- -->
+        <section class="landing-section" id="menu">
+          <div class="landing-section-head">
+            <span class="eyebrow">Menu Kami</span>
+            <h2>Kopi &amp; Camilan Pilihan</h2>
+          </div>
+
+          <div class="landing-menu-tabs">
+            <button class="tab-btn active" data-category="kopi">Kopi</button>
+            <button class="tab-btn" data-category="makanan">Makanan</button>
+          </div>
+
+          <div class="landing-menu-grid" id="landingMenuGrid"></div>
+        </section>
+
+        <!-- ---------- LOCATION ---------- -->
+        <section class="landing-section" id="location">
+          <div class="landing-section-head">
+            <span class="eyebrow">Kunjungi Kami</span>
+            <h2>Lokasi &amp; Jam Buka</h2>
+          </div>
+
+          <div class="location-layout">
+            <div class="location-photo">
+              <img
+                src="Toko Rasa Kopi.jpeg"
+                alt="Tampak depan kedai Rasa Kopi"
+              />
+            </div>
+            <div class="location-info">
+              <div class="location-info-row">
+                <h4>Alamat</h4>
+                <p>
+                  Jl. Kenanga Raya No. 12, Dekat Gerbang Kampus, Jakarta Barat,
+                  DKI Jakarta 11650
+                </p>
+              </div>
+              <div class="location-info-row">
+                <h4>Jam Operasional</h4>
+                <p>
+                  Senin – Jumat: 07.00 – 22.00<br />
+                  Sabtu – Minggu: 09.00 – 23.00
+                </p>
+              </div>
+              <div class="location-info-row">
+                <h4>Area Parkir</h4>
+                <p>Tersedia parkir motor &amp; mobil di halaman depan.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------- ABOUT US ---------- -->
+        <section class="landing-section" id="about">
+          <div class="landing-section-head">
+            <span class="eyebrow">Cerita Kami</span>
+            <h2>Tentang Rasa Kopi</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-text">
+              <p>
+                Rasa Kopi berdiri dari kecintaan sederhana terhadap secangkir
+                kopi yang hangat dan suasana yang nyaman untuk berkumpul.
+                Berlokasi tak jauh dari kampus, kami hadir sebagai tempat
+                singgah bagi mahasiswa, dosen, maupun siapa saja yang ingin
+                menikmati kopi berkualitas dengan harga bersahabat.
+              </p>
+              <p>
+                Setiap menu kami racik dengan biji kopi pilihan dan bahan segar,
+                disiapkan langsung oleh barista yang ramah. Kami percaya bahwa
+                kopi yang enak paling nikmat dinikmati sambil ngobrol santai
+                atau mengerjakan tugas bersama teman.
+              </p>
+              <div class="about-values">
+                <div class="about-value-card">
+                  <span class="about-value-icon"></span>
+                  <h4>Kualitas</h4>
+                  <p>Biji kopi pilihan, diseduh segar setiap hari.</p>
+                </div>
+                <div class="about-value-card">
+                  <span class="about-value-icon"></span>
+                  <h4>Nyaman</h4>
+                  <p>Tempat santai untuk nongkrong maupun belajar.</p>
+                </div>
+                <div class="about-value-card">
+                  <span class="about-value-icon"></span>
+                  <h4>Ramah</h4>
+                  <p>Harga bersahabat untuk kantong mahasiswa.</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-photo">
+              <img
+                src="Dalam Rasa Kopi.jpeg"
+                alt="Suasana di dalam Rasa Kopi"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------- CONTACT ---------- -->
+        <section class="landing-section" id="contact">
+          <div class="landing-section-head">
+            <span class="eyebrow">Hubungi Kami</span>
+            <h2>Contact</h2>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <h4>Alamat</h4>
+                  <p>
+                    Jl. Kenanga Raya No. 12, Dekat Gerbang Kampus, Jakarta Barat
+                  </p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <h4>Telepon / WhatsApp</h4>
+                  <p>0812-3456-7890</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <h4>Email</h4>
+                  <p>halo@rasakopi.id</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📸</span>
+                <div>
+                  <h4>Instagram</h4>
+                  <p>@rasakopi.id</p>
+                </div>
+              </div>
+            </div>
+        </section>
+
+        <footer class="landing-footer">
+          Rasa Kopi <br />Kopi &amp; camilan sekitar kampus.
+        </footer>
+      </main>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="store.js"></script>
+    <script src="landing.js"></script>
+  </body>
+</html>
